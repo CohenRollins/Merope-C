@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact - Cohen Rollins, Information Technology student and IT support technician.">
+  <title>Contact | Cohen Rollins</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="index.html">Cohen Rollins<span>IT Portfolio</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    <h1>Contact</h1>
+    <section>
+      <h2>Contact form</h2>
+      <p>For this class project, this form demonstrates HTML and JavaScript validation. It sends the information to the ZyBooks form viewer rather than emailing me directly.</p>
+      <p class="form-notice"><strong>Class demo only:</strong> Please use made-up information and a test password. Do not enter a real password or sensitive personal information.</p>
+      <form id="contact-form" action="https://wp.zybooks.com/form-viewer.php" method="post">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="fullName" type="text" minlength="5" maxlength="50" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <small>Use gmail.com, ccsnh.edu, or students.ccsnh.edu</small>
+          </div>
+          <div class="form-field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="(603) 123-4567" pattern="\([0-9]{3}\) [0-9]{3}-[0-9]{4}" required>
+          </div>
+          <div class="form-field">
+            <label for="birthday">Birthday</label>
+            <input id="birthday" name="birthday" type="date" required>
+          </div>
+          <div class="form-field full-width">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <div class="form-field">
+            <label for="password">Test password</label>
+            <input id="password" name="password" type="password" autocomplete="new-password" required>
+          </div>
+          <div class="form-field">
+            <label for="confirm-password">Confirm test password</label>
+            <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" required>
+          </div>
+        </div>
+        <p id="form-feedback" class="form-feedback" role="alert" aria-live="polite"></p>
+        <button class="button-link" type="submit">Submit test form</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Cohen Rollins &middot; Information Technology student &middot; CIS124 &middot; 2026</p>
+    <p><a href="index.html">Home</a> | <a href="projects.html">Projects</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+</body>
+</html>
