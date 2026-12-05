@@ -5,22 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Contact - Cohen Rollins, Information Technology student and IT support technician.">
   <title>Contact</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=portfolio-layout-20261205">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-name" href="../index.html"><img class="brand-image" src="../assets/clouds-nav.png" alt="" width="30" height="30"><span class="brand-label">MEROPE<span>-C</span><span class="brand-star" aria-hidden="true"> ✦</span></span></a>
+      <a class="site-name" href="../index.html">
+        <img src="../assets/clouds-nav.png" alt="" width="28" height="28">
+        <span>MEROPE<span class="brand-accent">-C</span></span>
+      </a>
       <nav class="main-nav" aria-label="Merope-C sections">
-        <a href="index.html" class="current-section">School / Portfolio</a>
+        <details class="nav-school">
+          <summary>School / Portfolio <span aria-hidden="true">⌄</span></summary>
+          <div class="nav-menu">
+            <a href="index.html">Portfolio Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://www.linkedin.com/in/cohen-rollins-572b2430b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </details>
         <a href="../pages/personal.html">Personal</a>
         <a href="../pages/house.html">PERC House</a>
       </nav>
     </div>
     <div class="school-bar">
       <div class="school-bar-inner">
-        <span class="school-label">Cohen Rollins / IT Portfolio</span>
+        <span class="school-label">Cohen Rollins <span>/ IT Portfolio</span></span>
         <nav class="school-nav" aria-label="Portfolio pages">
           <a href="index.html">Home</a>
           <a href="resume.html">Resume</a>
@@ -30,9 +42,9 @@
       </div>
     </div>
     <div class="page-heading-wrap">
-      <p class="eyebrow">Academic / Career</p>
+      <p class="eyebrow">School / Career</p>
       <h1 class="page-heading">Contact</h1>
-      <p class="page-summary">A contact form built for my CIS124 project.</p>
+      <p class="page-summary">A contact form for my web development class.</p>
     </div>
   </header>
   <main class="page">
