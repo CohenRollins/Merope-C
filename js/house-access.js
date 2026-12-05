@@ -10,9 +10,10 @@
      const res=await fetch('/house-api/public-photos',{credentials:'omit',cache:'no-store'});
      if(!res.ok)throw Error('Gallery unavailable');
      const photos=await res.json();
+     const recent=Array.isArray(photos)?photos.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,6):[];
      root.replaceChildren();
-     if(!photos.length){root.append(element('p','No public photos yet.','smallprint'));return;}
-     for(const p of photos.slice(0,6)){
+     if(!recent.length){root.append(element('p','No public photos yet.','smallprint'));return;}
+     for(const p of recent){
        const tile=element('button',null,'house-public-photo');
        tile.type='button';tile.setAttribute('aria-label','Open public house photo'+(p.caption?': '+p.caption:''));
        const img=element('img');img.src=p.url;img.alt=p.caption||'PERC House photo';img.loading='lazy';
