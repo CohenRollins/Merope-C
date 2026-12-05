@@ -10,6 +10,7 @@ I'm building a school portfolio for my web development class. The four pages, st
 - [Home](school/index.html)
 - [Resume](school/resume.html)
 - [Projects](school/projects.html)
+- [Future Plans](school/future.html)
 - [Contact](school/contact.html)
 
 The pages can be hosted on Polaris at `/school/` without changing the rest of Merope-C. See the school README for the assignment requirements and form testing notes.

@@ -16,7 +16,7 @@
     const inFolder=/(?:\/pages\/|\/portfolio\/|\/school\/)/.test(location.pathname);
     const rel=inCharacters?'../../':inFolder?'../':'';
     const groups=[
-      {label:'School / Portfolio',href:'school/index.html',items:[['Portfolio Home','school/index.html'],['Resume','school/resume.html'],['Projects','school/projects.html'],['Contact','school/contact.html'],['LinkedIn','https://www.linkedin.com/in/cohen-rollins-572b2430b/']]},
+      {label:'School / Portfolio',href:'school/index.html',items:[['Portfolio Home','school/index.html'],['Resume','school/resume.html'],['Projects','school/projects.html'],['Future Plans','school/future.html'],['Contact','school/contact.html'],['LinkedIn','https://www.linkedin.com/in/cohen-rollins-572b2430b/']]},
       {label:'Personal',href:'pages/personal.html',items:[['Personal home','pages/personal.html'],['About Coco','pages/about.html'],['Art Gallery','pages/art.html'],['Clouds & Lore','pages/lore.html'],['Anime Hub','pages/anime.html'],['Streams & Socials','pages/twitch.html'],['My Circle','pages/circle.html'],['Anti-Glonk','pages/anti-glonk.html']]},
       {label:'PERC House',href:'pages/house.html',items:[['PERC House','pages/house.html'],['House rules','pages/house.html#rules'],['House information & code','pages/house-access.html'],['House photo albums','pages/house-access.html#photos'],['PERC Bot','pages/perc.html']]}
     ];
