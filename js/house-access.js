@@ -12,7 +12,7 @@
      const photos=await res.json();
      root.replaceChildren();
      if(!photos.length){root.append(element('p','No public photos yet.','smallprint'));return;}
-     for(const p of photos.slice(0,3)){
+     for(const p of photos.slice(0,6)){
        const tile=element('button',null,'house-public-photo');
        tile.type='button';tile.setAttribute('aria-label','Open public house photo'+(p.caption?': '+p.caption:''));
        const img=element('img');img.src=p.url;img.alt=p.caption||'PERC House photo';img.loading='lazy';
