@@ -45,3 +45,4 @@ Before submitting, check all five pages with the [W3C HTML validator](https://va
 - December 5, 2026 - Connected the portfolio to Merope-C's navigation and matched its dark design.
 - December 5, 2026 - Fixed the header layout, simplified the colors, and put LinkedIn in the School / Portfolio menu.
 - December 5, 2026 - Added a Future Plans page for my home lab and ideas for game servers.
+- December 5, 2026 - Cleaned up the writing on the school pages so it sounds more like me.
