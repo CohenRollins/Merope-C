@@ -13,10 +13,10 @@
     const nav=document.querySelector('.topbar .navlinks');
     if(!nav)return;
     const inCharacters=location.pathname.includes('/pages/characters/');
-    const inFolder=/(?:\/pages\/|\/portfolio\/)/.test(location.pathname);
+    const inFolder=/(?:\/pages\/|\/portfolio\/|\/school\/)/.test(location.pathname);
     const rel=inCharacters?'../../':inFolder?'../':'';
     const groups=[
-      {label:'School / Portfolio',href:'portfolio/index.html',items:[['Portfolio','portfolio/index.html'],['LinkedIn','https://www.linkedin.com/in/cohen-rollins-572b2430b/']]},
+      {label:'School / Portfolio',href:'school/index.html',items:[['Portfolio Home','school/index.html'],['Resume','school/resume.html'],['Projects','school/projects.html'],['Contact','school/contact.html'],['LinkedIn','https://www.linkedin.com/in/cohen-rollins-572b2430b/']]},
       {label:'Personal',href:'pages/personal.html',items:[['Personal home','pages/personal.html'],['About Coco','pages/about.html'],['Art Gallery','pages/art.html'],['Clouds & Lore','pages/lore.html'],['Anime Hub','pages/anime.html'],['Streams & Socials','pages/twitch.html'],['My Circle','pages/circle.html'],['Anti-Glonk','pages/anti-glonk.html']]},
       {label:'PERC House',href:'pages/house.html',items:[['PERC House','pages/house.html'],['House rules','pages/house.html#rules'],['House information & code','pages/house-access.html'],['House photo albums','pages/house-access.html#photos'],['PERC Bot','pages/perc.html']]}
     ];
@@ -27,7 +27,7 @@
       const anchor=document.createElement('a');anchor.href=rel+group.href;
       anchor.className='nav-main-link';anchor.textContent=group.label;
       const arrow=document.createElement('span');arrow.className='nav-caret';arrow.setAttribute('aria-hidden','true');arrow.textContent='⌄';anchor.append(arrow);
-      const active=group.label==='School / Portfolio'?at.includes('/portfolio/'):
+      const active=group.label==='School / Portfolio'?(at.includes('/school/')||at.includes('/portfolio/')):
           group.label==='PERC House'?/(?:\/house(?:-access)?\.html|\/perc\.html)/.test(at):
           /(\/personal\.html|\/about\.html|\/art\.html|\/lore\.html|\/anime\.html|\/twitch\.html|\/circle\.html|\/anti-glonk\.html|\/characters\/)/.test(at);
       if(active)anchor.setAttribute('aria-current','page');
