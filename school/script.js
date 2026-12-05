@@ -66,6 +66,8 @@ document.addEventListener("DOMContentLoaded", function () {
       event.preventDefault();
       feedback.textContent = errors.join(" ");
       firstInvalid.focus();
+    } else {
+      feedback.textContent = "";
     }
     // No password or form information is saved to localStorage or cookies.
     // If everything passes, the browser sends the form to the required ZyBooks URL.
