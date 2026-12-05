@@ -42,3 +42,4 @@ Before submitting, check the four pages with the [W3C HTML validator](https://va
 
 - December 5, 2026 - Set up the four portfolio pages, shared stylesheet, and required contact form.
 - December 5, 2026 - Connected the portfolio to Merope-C's navigation and matched its dark design.
+- December 5, 2026 - Fixed the header layout, simplified the colors, and put LinkedIn in the School / Portfolio menu.
